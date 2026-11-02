@@ -805,7 +805,8 @@
               "faq/feature-monitor-email/schema-workspace-authentication",
               "faq/feature-monitor-email/version-api-endpoint"
             ]
-          }
+          },
+          "search"
         ]
       }
     ]
